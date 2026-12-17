@@ -1,0 +1,75 @@
+﻿URL;Название;Ниша;Доступен;Финальный URL;Найдено нарушений;Ошибки;Дата проверки
+a-dent-zhukova.clients.site;А-Дент;стоматология;Да;https://a-dent-zhukova.clients.site/;0;;2026-12-17T18:42:49.893782
+amara-spb.ru;Амара;стоматология;Нет;;0;"Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://amara-spb.ru/"", waiting until ""domcontentloaded""
+";2026-12-17T18:42:49.907184
+atlantia3d.ru;Атлантия;стоматология;Да;http://atlantia3d.ru/;1;;2026-12-17T18:42:49.909210
+clinic-medinfo.ru;МедИнфо;стоматология;Да;https://clinic-medinfo.ru/;1;;2026-12-17T18:42:49.910966
+deltadent-spb.ru;Дельта дент;стоматология;Да;https://deltadent-spb.ru/;1;;2026-12-17T18:42:49.912943
+dentalspb.ru;Дентал;стоматология;Нет;;0;"Page.goto: net::ERR_NETWORK_CHANGED at https://dentalspb.ru/
+Call log:
+  - navigating to ""https://dentalspb.ru/"", waiting until ""domcontentloaded""
+";2026-12-17T18:42:55.528452
+doctorkolodiy.ru;Стоматология доктора Колодий;стоматология;Нет;;0;"Page.goto: net::ERR_NETWORK_CHANGED at https://doctorkolodiy.ru/
+Call log:
+  - navigating to ""https://doctorkolodiy.ru/"", waiting until ""domcontentloaded""
+";2026-12-17T18:42:55.558676
+efimed.ru;Эфимед;стоматология;Нет;;0;"Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://efimed.ru/"", waiting until ""domcontentloaded""
+";2026-12-17T18:42:57.612749
+ginkgolab.ru;GinkgoLab;стоматология;Да;https://ginkgolab.ru/;2;;2026-12-17T18:42:59.127870
+idealist-dent.ru;Идеалист;стоматология;Да;https://idealist-dent.ru/;2;;2026-12-17T18:43:00.839959
+kosmodent.spb.ru;Космодент;стоматология;Нет;;0;URL is not public: https://kosmodent.spb.ru;2026-12-17T18:43:00.896216
+mag-clinic.ru;Маг;стоматология;Нет;;0;URL is not public: https://mag-clinic.ru;2026-12-17T18:43:01.009194
+megapolisdent.com;Мегаполис Дент;стоматология;Нет;;0;"Page.goto: net::ERR_CONNECTION_REFUSED at https://megapolisdent.com/
+Call log:
+  - navigating to ""https://megapolisdent.com/"", waiting until ""domcontentloaded""
+";2026-12-17T18:43:01.088531
+newclinic.spb.ru;NEWCLINIC;стоматология;Да;https://newclinic.spb.ru/;1;;2026-12-17T18:43:05.103902
+parodontoclinic.ru;PARODONTO;стоматология;Да;https://parodontoclinic.ru/;1;;2026-12-17T18:43:08.663345
+primstoma.ru;Приморская стоматологическая клиника;стоматология;Нет;;0;URL is not public: https://primstoma.ru;2026-12-17T18:43:10.357645
+resmile.ru;Реконструкция;стоматология;Да;https://resmile.ru/;1;;2026-12-17T18:43:10.447978
+sinizastom.ru;Синица;стоматология;Да;https://ldclinic.spb.ru/;2;;2026-12-17T18:43:15.317996
+sp15.spb.ru;"Стоматологическая поликлиника №15 отделение ""Пражское""";стоматология;Нет;;0;URL is not public: https://sp15.spb.ru;2026-12-17T18:43:17.942358
+stom11.ru;Стоматологическая клиника №11;стоматология;Да;https://stom11.ru/;0;;2026-12-17T18:43:18.130738
+stomdiadema.ru;Diadema;стоматология;Да;https://stomdiadema.ru/;0;;2026-12-17T18:43:19.463412
+swedishdental.ru;Шведская стоматология;стоматология;Да;https://swedishdental.ru/;2;;2026-12-17T18:43:21.242086
+vashstomatolog.com;Ваш стоматолог;стоматология;Да;https://vashstomatolog.com/;1;;2026-12-17T18:43:24.673773
+xn----7sbhjccbq8amc0e8bxd.xn--p1ai;Жемчужина Невы;стоматология;Нет;;0;URL is not public: https://xn----7sbhjccbq8amc0e8bxd.xn--p1ai;2026-12-17T18:43:27.302461
+zm-clinic.com;Клиника доктора Захарова;стоматология;Да;https://zm-clinic.com/;0;;2026-12-17T18:43:27.564710
+2x2club.ru;Дважды Два;детский центр;Да;https://2x2club.ru/;1;;2026-12-17T18:43:28.608091
+akademsema-spb.ru;Сёма;детский центр;Нет;;0;"Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://akademsema-spb.ru/"", waiting until ""domcontentloaded""
+";2026-12-17T18:43:34.256739
+center-psychology.ru;Центр Л.А. Ясюковой;детский центр;Нет;;0;"Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://center-psychology.ru/"", waiting until ""domcontentloaded""
+";2026-12-17T18:43:36.790499
+d093.shko.la;Детский сад № 93;детский центр;Нет;;0;"Page.goto: net::ERR_CONNECTION_CLOSED at https://d093.shko.la/
+Call log:
+  - navigating to ""https://d093.shko.la/"", waiting until ""domcontentloaded""
+";2026-12-17T18:43:37.442841
+detidar.ru;Дар;детский центр;Нет;;0;URL is not public: https://detidar.ru;2026-12-17T18:43:39.351994
+doshkolniki.spb.ru;Дельфин;детский центр;Да;https://doshkolniki.spb.ru/;1;;2026-12-17T18:43:39.504851
+dou125spb.nubex.ru;Детский сад № 125;детский центр;Да;https://ds125.admiral.gov.spb.ru/;2;;2026-12-17T18:43:39.940597
+ds33spb.nubex.ru;Детский сад № 33;детский центр;Да;https://ds33.admiral.gov.spb.ru/;2;;2026-12-17T18:43:45.023891
+egozaspb.ru;Детский центр «Егоза»;детский центр;Да;https://egozaspb.ru/;0;;2026-12-17T18:43:45.933991
+golosdetstva-spb.ru;Голос детства;детский центр;Да;https://golosdetstva-spb.ru/;0;;2026-12-17T18:43:47.637814
+izuminkaspb.ru;Изюминка;детский центр;Да;https://izuminkaspb.ru/;1;;2026-12-17T18:43:53.040764
+kolibrist.ru;Колибри;детский центр;Нет;;0;URL is not public: https://kolibrist.ru;2026-12-17T18:43:57.500198
+malenkievelikani.tilda.ws;Маленькие великаны;детский центр;Да;https://malenkievelikani.tilda.ws/;1;;2026-12-17T18:43:57.699303
+mi-lashka2020.ru;Милашка;детский центр;Нет;;0;URL is not public: https://mi-lashka2020.ru;2026-12-17T18:43:58.049991
+montessori-status.spb.ru;Монтессори-центр «Статус»;детский центр;Да;https://montessori-status.spb.ru/;3;;2026-12-17T18:43:58.120076
+nezabudka.center;детский центр Незабудка;детский центр;Нет;;0;URL is not public: https://nezabudka.center;2026-12-17T18:43:58.585534
+primdou73.ru;Детский сад № 73;детский центр;Да;https://primdou73.ru/;2;;2026-12-17T18:43:58.704059
+rodnichok-78.ru;Родничок;детский центр;Нет;;0;URL is not public: https://rodnichok-78.ru;2026-12-17T18:44:02.326838
+sadrazvitie.ru;Развитие;детский центр;Да;https://sadrazvitie.ru/;1;;2026-12-17T18:44:02.438935
+studium-school.ru;Студиум;детский центр;Да;https://studium-school.ru/;1;;2026-12-17T18:44:03.515175
+svetljachok.chat.ru;Светлячок;детский центр;Да;https://svetljachok.chat.ru/;1;;2026-12-17T18:44:05.531020
+unikea-club.ru;Юникея;детский центр;Да;https://unikea-club.ru/;0;;2026-12-17T18:44:08.023727
+vsesvoi23.tilda.ws;Все свои;детский центр;Да;https://vsesvoi23.tilda.ws/;1;;2026-12-17T18:44:09.212479
+xn---78-mddbgvp6a6bf1c.xn--p1ai;Чудо детки;детский центр;Нет;;0;URL is not public: https://xn---78-mddbgvp6a6bf1c.xn--p1ai;2026-12-17T18:44:09.325394
+yareggio.ru;Reggio Life;детский центр;Нет;;0;URL is not public: https://yareggio.ru;2026-12-17T18:44:09.423294

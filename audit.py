@@ -461,6 +461,7 @@ async def audit_site(url: str, site_name: str, niche: str) -> AuditResult:
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(headless=True)
         context = await browser.new_context(
+            ignore_https_errors=True,
             user_agent=(
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                 "AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -551,7 +552,7 @@ def write_results_atomic(results: list[AuditResult], output_path: str):
 
 
 async def main():
-    """Запуск аудита из CSV-файла."""
+    """Запуск аудита из CSV-файла с параллельной обработкой."""
     if len(sys.argv) < 2:
         print("Usage: python audit.py <sites.csv> [output.csv]")
         sys.exit(1)
@@ -559,6 +560,7 @@ async def main():
     input_path = sys.argv[1]
     output_path = sys.argv[2] if len(sys.argv) > 2 else "audit_results.csv"
 
+    # Читаем список сайтов (utf-8-sig для совместимости с collect_sites_osm.py)
     sites = []
     with open(input_path, "r", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f, delimiter=";")
@@ -569,20 +571,70 @@ async def main():
                 "niche": row.get("Ниша", "").strip(),
             })
 
-    logger.info("Starting audit of %d sites", len(sites))
+    logger.info("Starting audit of %d sites (parallel=5)", len(sites))
 
-    results = []
-    for site in sites:
-        if not site["url"]:
-            continue
-        result = await audit_site(site["url"], site["name"], site["niche"])
-        results.append(result)
-        logger.info(
-            "Audited %s: %d findings",
-            site["url"], len(result.findings),
-        )
+    # Семафор ограничивает количество одновременных браузеров
+    sem = asyncio.Semaphore(5)
 
-    write_results_atomic(results, output_path)
+    # Обёртка: берёт семафор, вызывает audit_site, ловит все исключения
+    async def audit_with_semaphore(site):
+        async with sem:
+            try:
+                if not site["url"]:
+                    return AuditResult(
+                        url=site["url"],
+                        name=site["name"],
+                        niche=site["niche"],
+                        available=False,
+                        final_url="",
+                        findings=[],
+                        error="Empty URL",
+                        timestamp=datetime.now().isoformat(),
+                    )
+                return await audit_site(site["url"], site["name"], site["niche"])
+            except Exception as e:
+                logger.warning("Audit failed for %s: %s", site["url"], e)
+                return AuditResult(
+                    url=site["url"],
+                    name=site["name"],
+                    niche=site["niche"],
+                    available=False,
+                    final_url="",
+                    findings=[],
+                    error=str(e),
+                    timestamp=datetime.now().isoformat(),
+                )
+
+    # Создаём задачи для всех сайтов
+    tasks = [audit_with_semaphore(site) for site in sites]
+
+    # Запускаем все задачи параллельно, return_exceptions=True чтобы один сбой не ронял всё
+    results = await asyncio.gather(*tasks, return_exceptions=True)
+
+    # Обрабатываем результаты: превращаем исключения в AuditResult
+    final_results = []
+    for site, result in zip(sites, results):
+        if isinstance(result, Exception):
+            logger.error("Unhandled exception for %s: %s", site["url"], result)
+            final_results.append(AuditResult(
+                url=site["url"],
+                name=site["name"],
+                niche=site["niche"],
+                available=False,
+                final_url="",
+                findings=[],
+                error=f"Unhandled: {result}",
+                timestamp=datetime.now().isoformat(),
+            ))
+        else:
+            final_results.append(result)
+
+    # Фильтруем пустые (если были пропущены)
+    final_results = [r for r in final_results if r is not None]
+
+    logger.info("Audit complete: %d sites processed", len(final_results))
+
+    write_results_atomic(final_results, output_path)
 
 
 if __name__ == "__main__":
